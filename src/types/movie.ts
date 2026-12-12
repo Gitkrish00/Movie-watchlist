@@ -2,7 +2,7 @@ export type MovieStatus = 'want-to-watch' | 'Watching' | 'watched'
 
 export interface Movie {
     id: number
-    tile: string
+    title: string
     director: string
     year: number
     genre: string
