@@ -1,0 +1,14 @@
+[
+  { "id": 1, "title": "The Lord of the Rings: The Fellowship of the Ring", "director": "Peter Jackson", "year": 2001, "genre": "Fantasy", "rating": 8.9, "status": "want-to-watch", "notes": "The start." },
+  { "id": 2, "title": "The Lord of the Rings: The Two Towers", "director": "Peter Jackson", "year": 2002, "genre": "Fantasy", "rating": 8.8, "status": "want-to-watch", "notes": "" },
+  { "id": 3, "title": "The Lord of the Rings: The Return of the King", "director": "Peter Jackson", "year": 2003, "genre": "Fantasy", "rating": 9.0, "status": "want-to-watch", "notes": "" },
+  { "id": 4, "title": "Dead Poets Society", "director": "Peter Weir", "year": 1989, "genre": "Drama", "rating": 8.1, "status": "watched", "notes": "AHAHAHA" },
+  { "id": 5, "title": "Fight Club", "director": "David Fincher", "year": 1999, "genre": "Drama", "rating": 8.8, "status": "watched", "notes": "" },
+  { "id": 6, "title": "Memento", "director": "Christopher Nolan", "year": 2000, "genre": "Thriller", "rating": 8.4, "status": "watched", "notes": "" },
+  { "id": 7, "title": "Star Wars: Episode IV - A New Hope", "director": "George Lucas", "year": 1977, "genre": "Sci-Fi", "rating": 8.6, "status": "want-to-watch", "notes": "" },
+  { "id": 8, "title": "Inception", "director": "Christopher Nolan", "year": 2010, "genre": "Sci-Fi", "rating": 8.8, "status": "watched", "notes": "" },
+  { "id": 9, "title": "The Prestige", "director": "Christopher Nolan", "year": 2006, "genre": "Thriller", "rating": 8.5, "status": "watching", "notes": "" },
+  { "id": 10, "title": "The Shawshank Redemption", "director": "Frank Darabont", "year": 1994, "genre": "Drama", "rating": 9.3, "status": "watched", "notes": "" },
+  { "id": 11, "title": "Good Will Hunting", "director": "Gus Van Sant", "year": 1997, "genre": "Drama", "rating": 8.3, "status": "watching", "notes": "Beautiful movie" },
+  { "id": 12, "title": "The Matrix", "director": "The Wachowskis", "year": 1999, "genre": "Sci-Fi", "rating": 8.7, "status": "want-to-watch", "notes": "" }
+]
