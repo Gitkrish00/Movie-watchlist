@@ -1,13 +1,11 @@
-import { useEffect, useState } from 'react'
-import type { Movie } from './types/movie'
-import { getMovies } from './services/movieService'
+import { useMovies } from './hooks/useMovies'
 
 function App() {
-  const [movies, setMovies] = useState<Movie[]>([])
+  const { movies, loading, error } = useMovies()
 
-  useEffect(() => {
-    getMovies().then(setMovies)
-  }, [])
+  if (loading) return <p>Loading movies...</p>
+  if (error) return <p role="alert">Something went wrong: {error}</p>
+  if (movies.length === 0) return <p>No movies found.</p>
 
   return (
     <div>
