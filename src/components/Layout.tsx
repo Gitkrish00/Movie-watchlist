@@ -44,7 +44,7 @@ function Layout() {
         <Outlet />
       </main>
       <footer>
-        <p>Movie Watchlist</p>
+        <p>Movie Watchlist · Demo app: changes are kept in memory and reset when you refresh.</p>
       </footer>
     </>
   )

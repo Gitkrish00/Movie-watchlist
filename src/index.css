@@ -181,3 +181,15 @@ button[type='submit']:disabled {
   opacity: 0.5;
   cursor: not-allowed;
 }
+.form-field select {
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font: inherit;
+  background: #ffffff;
+}
+
+.form-field input[aria-invalid='true'],
+.form-field select[aria-invalid='true'] {
+  border-color: #b91c1c;
+}
