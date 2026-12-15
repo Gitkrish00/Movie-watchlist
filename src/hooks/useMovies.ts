@@ -1,18 +1,15 @@
-import { useEffect, useState } from 'react'
-import type { Movie } from '../types/movie'
-import { getMovies } from '../services/movieService'
+import { useEffect } from 'react'
+import { useMovieStore } from '../store/movieStore'
 
 export function useMovies() {
-  const [movies, setMovies] = useState<Movie[]>([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
+  const movies = useMovieStore((state) => state.movies)
+  const loaded = useMovieStore((state) => state.loaded)
+  const error = useMovieStore((state) => state.error)
+  const loadMovies = useMovieStore((state) => state.loadMovies)
 
   useEffect(() => {
-    getMovies()
-      .then(setMovies)
-      .catch((err: Error) => setError(err.message))
-      .finally(() => setLoading(false))
-  }, [])
+    loadMovies()
+  }, [loadMovies])
 
-  return { movies, loading, error }
+  return { movies, loading: !loaded && !error, error }
 }
