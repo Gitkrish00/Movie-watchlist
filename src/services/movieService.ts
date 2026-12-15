@@ -9,6 +9,11 @@ export async function getMovies(): Promise<Movie[]> {
     throw new Error(`Failed to load movies (status ${response.status})`)
   }
 
+  try {
   const data: Movie[] = await response.json()
   return data
+} catch {
+  throw new Error('The movie data could not be read. Please try again later.')
+}
+
 }
