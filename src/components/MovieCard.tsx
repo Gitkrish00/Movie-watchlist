@@ -1,4 +1,5 @@
 import type { Movie } from '../types/movie'
+import { Link } from 'react-router-dom'
 
 interface MovieCardProps {
   movie: Movie
@@ -7,7 +8,9 @@ interface MovieCardProps {
 function MovieCard({ movie }: MovieCardProps) {
   return (
     <article className="movie-card">
-      <h2>{movie.title}</h2>
+      <h2>
+        <Link to = {'/movies/${movie.id}'}>{movie.title}</Link>
+    </h2>
       <p>
         {movie.director} · {movie.year}
       </p>
