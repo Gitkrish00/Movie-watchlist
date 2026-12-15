@@ -1,4 +1,6 @@
 import { useMovies } from './hooks/useMovies'
+import MovieCard from './components/MovieCard'
+
 
 function App() {
   const { movies, loading, error } = useMovies()
@@ -10,13 +12,12 @@ function App() {
   return (
     <div>
       <h1>Movie Watchlist</h1>
-      <ul>
+      <div>
         {movies.map((movie) => (
-          <li key={movie.id}>
-            {movie.title} ({movie.year})
-          </li>
+          <MovieCard key={movie.id} movie={movie} />
+            
         ))}
-      </ul>
+      </div>
     </div>
   )
 }
