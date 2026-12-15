@@ -11,9 +11,11 @@ function MovieList() {
   return (
     <section>
       <h1>All movies</h1>
-      {movies.map((movie) => (
+      <div className="movie-grd">
+        {movies.map((movie) => (
         <MovieCard key={movie.id} movie={movie} />
       ))}
+      </div>
     </section>
   )
 }

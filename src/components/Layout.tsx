@@ -5,7 +5,14 @@ function Layout() {
     <>
       <header>
         <nav aria-label="Main navigation">
-          <NavLink to="/">Home</NavLink> | <NavLink to="/movies">Movies</NavLink>
+            <ul className="nav-list">
+                <li>
+                    <NavLink to="/" end>Home</NavLink>
+                </li>
+                <li>
+                    <NavLink to="/movies">Movies</NavLink>
+                </li>
+            </ul>
         </nav>
       </header>
       <main>
